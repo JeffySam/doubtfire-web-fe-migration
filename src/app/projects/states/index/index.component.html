@@ -1,0 +1,10 @@
+<div class="projects-index-container">
+  <!-- Content for projects index state -->
+  <div *ngIf="project">
+    <h1>{{ project.name }}</h1>
+    <div *ngIf="unit">
+      <h2>{{ unit.name }}</h2>
+      <!-- Project content will go here -->
+    </div>
+  </div>
+</div>
